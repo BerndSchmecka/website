@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucas Neuber, B.Sc.</title>
+<meta name="description" content="Lucas Neuber, B.Sc. Softwareingenieur aus Freiberg, Sachsen.">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+:root{--bg:#0000a8;--ink:#e6e6e6;--hi:#ffff55;--dim:#a9b4ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:17px/1.6 ui-monospace,"Cascadia Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace}
+main{max-width:54rem;padding:clamp(1.5rem,7vh,4.5rem) clamp(1rem,5vw,4rem) 3rem}
+p,dl,h1,h2,dd{margin:0;font:inherit}
+main>*{margin-bottom:1.6em}
+h2{color:var(--dim)}
+h2::before{content:"% "}
+main>h2{margin-bottom:0}
+dl{display:grid;grid-template-columns:12.5ch minmax(0,1fr)}
+dt{white-space:nowrap}
+#vita+dl{row-gap:.8em}
+dt::after{content:":"}
+dd{overflow-wrap:anywhere}
+h1{display:inline;background:var(--hi);color:var(--bg);font-weight:700;padding:.1em .4em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+a{color:var(--hi);text-underline-offset:.2em}
+a:hover{background:var(--hi);color:var(--bg);text-decoration:none}
+a:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
+.cur::after{content:"";display:inline-block;width:1ch;height:1.1em;vertical-align:-.2em;background:var(--ink);animation:b 1.1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.cur::after{animation:none}}
+@media(max-width:480px){body{font-size:15px}}
+</style>
+</head>
+<body>
+<main>
+<p>$ whois ln.gl</p>
+
+<dl>
+<dt>person</dt><dd><h1>Lucas Neuber, B.Sc.</h1></dd>
+<dt>descr</dt><dd>Softwareingenieur</dd>
+<dt>address</dt><dd>Freiberg, Sachsen</dd>
+</dl>
+
+<h2>Kontakt</h2>
+<dl>
+<dt>e-mail</dt><dd><a href="mailto:kontakt@lneuber.de">kontakt@lneuber.de</a></dd>
+<dt>matrix</dt><dd><a href="https://matrix.to/#/@ln:ln.gl">@ln:ln.gl</a></dd>
+<dt>mastodon</dt><dd><a rel="me" href="https://infosec.exchange/@ljn">@ljn@infosec.exchange</a></dd>
+<dt>github</dt><dd><a href="https://github.com/BerndSchmecka/">BerndSchmecka</a></dd>
+<dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/lucas-n-84084b320/">Lucas Neuber</a></dd>
+</dl>
+
+<!-- Neueste Station zuerst. Pro Station ein <dt>/<dd>-Paar. -->
+<h2 id="vita">Vita</h2>
+<dl>
+<dt>2024–heute</dt><dd>Technischer Mitarbeiter, TU Bergakademie Freiberg<br><a href="https://tu-freiberg.de/ubisys/team">Ubiquitous Computing &amp; Smart Systems</a><br>Mitarbeit an der Feuerwehr-App FwA 16/2, <a href="https://feuer.app">feuer.app</a></dd>
+<dt>2022–2024</dt><dd>Studentische Hilfskraft, TU Bergakademie Freiberg<br>Mitarbeit an der Feuerwehr-App FwA 16/2</dd>
+<dt>2020–2024</dt><dd>B.Sc. Angewandte Informatik, TU Bergakademie Freiberg</dd>
+</dl>
+
+<!-- Hobby: bei Bedarf bis zum </dl> ersatzlos löschen. -->
+<h2>Nebenbei</h2>
+<dl>
+<dt>hobby</dt><dd>Eigenes Netz, <a href="https://bgp.tools/as/216233">AS216233</a></dd>
+</dl>
+
+<h2 id="impressum">Impressum, Angaben gemäß § 5 DDG</h2>
+<p>Lucas Neuber<br>Nikolaigasse 19<br>09599 Freiberg<br>Deutschland<br><a href="mailto:kontakt@lneuber.de">kontakt@lneuber.de</a></p>
+
+<p class="cur">$ </p>
+</main>
+</body>
+</html>
