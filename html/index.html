@@ -20,37 +20,63 @@
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "Person",
- "@id": "https://ln.gl/#person",
- "name": "Lucas Neuber",
- "honorificSuffix": "B.Sc.",
- "jobTitle": "Softwareingenieur",
+ "@type": "ProfilePage",
+ "@id": "https://ln.gl/",
  "url": "https://ln.gl/",
- "email": "mailto:kontakt@lneuber.de",
- "address": {
-  "@type": "PostalAddress",
-  "addressLocality": "Freiberg",
-  "addressRegion": "Sachsen",
-  "addressCountry": "DE"
- },
- "worksFor": {
-  "@type": "CollegeOrUniversity",
-  "name": "TU Bergakademie Freiberg",
-  "url": "https://tu-freiberg.de/"
- },
- "alumniOf": {
-  "@type": "CollegeOrUniversity",
-  "name": "TU Bergakademie Freiberg",
-  "url": "https://tu-freiberg.de/"
- },
- "sameAs": [
-  "https://github.com/BerndSchmecka/",
-  "https://infosec.exchange/@ljn",
-  "https://www.linkedin.com/in/lucas-n-84084b320/",
-  "https://www.instagram.com/lcs.nbr/",
-  "https://www.qrz.com/db/DN9LJN",
-  "https://tu-freiberg.de/ubisys/team"
- ]
+ "name": "Lucas Neuber, B.Sc.",
+ "inLanguage": "de",
+ "mainEntity": {
+  "@type": "Person",
+  "@id": "https://ln.gl/#person",
+  "name": "Lucas Neuber",
+  "honorificSuffix": "B.Sc.",
+  "jobTitle": "Softwareingenieur",
+  "url": "https://ln.gl/",
+  "email": "mailto:kontakt@lneuber.de",
+  "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "Freiberg",
+   "addressRegion": "Sachsen",
+   "addressCountry": "DE"
+  },
+  "worksFor": {
+   "@type": "CollegeOrUniversity",
+   "@id": "https://tu-freiberg.de/#org",
+   "name": "TU Bergakademie Freiberg",
+   "url": "https://tu-freiberg.de/"
+  },
+  "alumniOf": {
+   "@id": "https://tu-freiberg.de/#org"
+  },
+  "sameAs": [
+   "https://github.com/BerndSchmecka/",
+   "https://infosec.exchange/@ljn",
+   "https://www.linkedin.com/in/lucas-n-84084b320/",
+   "https://www.instagram.com/lcs.nbr/",
+   "https://www.qrz.com/db/DN9LJN"
+  ],
+  "givenName": "Lucas",
+  "familyName": "Neuber",
+  "alternateName": [
+   "BerndSchmecka",
+   "DN9LJN"
+  ],
+  "description": "Softwareingenieur aus Freiberg, entwickelt an der TU Bergakademie Freiberg die Feuerwehr-App FwA 16/2 mit.",
+  "affiliation": {
+   "@type": "Organization",
+   "name": "Professur für Ubiquitous Computing and Smart Systems",
+   "url": "https://tu-freiberg.de/ubisys/team",
+   "parentOrganization": {
+    "@id": "https://tu-freiberg.de/#org"
+   }
+  },
+  "knowsAbout": [
+   "Softwareentwicklung",
+   "Software für Feuerwehren",
+   "Amateurfunk",
+   "Computernetzwerke"
+  ]
+ }
 }
 </script>
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -89,6 +115,7 @@ a:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
 <dt>person</dt><dd><h1>Lucas Neuber, B.Sc.</h1></dd>
 <dt>descr</dt><dd>Softwareingenieur</dd>
 <dt>address</dt><dd>Freiberg, Sachsen</dd>
+<dt>remarks</dt><dd>Ich entwickle an der TU Bergakademie Freiberg Software für Feuerwehren. Nebenbei funke ich und betreibe mein eigenes Netz.</dd>
 </dl>
 
 <h2>Kontakt</h2>
@@ -97,8 +124,8 @@ a:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
 <dt>matrix</dt><dd><a href="https://matrix.to/#/@ln:ln.gl">@ln:ln.gl</a></dd>
 <dt>mastodon</dt><dd><a rel="me" href="https://infosec.exchange/@ljn">@ljn@infosec.exchange</a></dd>
 <dt>instagram</dt><dd><a rel="me" href="https://www.instagram.com/lcs.nbr/">@lcs.nbr</a></dd>
-<dt>github</dt><dd><a href="https://github.com/BerndSchmecka/">BerndSchmecka</a></dd>
-<dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/lucas-n-84084b320/">Lucas Neuber</a></dd>
+<dt>github</dt><dd><a rel="me" href="https://github.com/BerndSchmecka/">BerndSchmecka</a></dd>
+<dt>linkedin</dt><dd><a rel="me" href="https://www.linkedin.com/in/lucas-n-84084b320/">Lucas Neuber</a></dd>
 </dl>
 
 <!-- Neueste Station zuerst. Pro Station ein <dt>/<dd>-Paar. -->
@@ -112,7 +139,7 @@ a:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
 <!-- Pro Hobby eine Zeile, einzeln löschbar. -->
 <h2>Nebenbei</h2>
 <dl>
-<dt>hobby</dt><dd>Amateurfunk, <a href="https://www.qrz.com/db/DN9LJN">DN9LJN</a></dd>
+<dt>hobby</dt><dd>Amateurfunk, <a rel="me" href="https://www.qrz.com/db/DN9LJN">DN9LJN</a></dd>
 <dt>hobby</dt><dd>Eigenes Netz, <a href="https://bgp.tools/as/216233">AS216233</a></dd>
 </dl>
 
